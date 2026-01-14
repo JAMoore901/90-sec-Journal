@@ -1,0 +1,602 @@
+[
+  {
+    "id": "p001",
+    "text": "What moment brought you calm today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p002",
+    "text": "What moment brought you calm this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p003",
+    "text": "What moment brought you calm this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p004",
+    "text": "What moment brought you calm this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p005",
+    "text": "What moment brought you calm this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p006",
+    "text": "What challenged you today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p007",
+    "text": "What challenged you this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p008",
+    "text": "What challenged you this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p009",
+    "text": "What challenged you this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p010",
+    "text": "What challenged you this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p011",
+    "text": "What are you grateful for today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p012",
+    "text": "What are you grateful for this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p013",
+    "text": "What are you grateful for this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p014",
+    "text": "What are you grateful for this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p015",
+    "text": "What are you grateful for this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p016",
+    "text": "What did you learn today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p017",
+    "text": "What did you learn this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p018",
+    "text": "What did you learn this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p019",
+    "text": "What did you learn this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p020",
+    "text": "What did you learn this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p021",
+    "text": "What are you proud of today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p022",
+    "text": "What are you proud of this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p023",
+    "text": "What are you proud of this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p024",
+    "text": "What are you proud of this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p025",
+    "text": "What are you proud of this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p026",
+    "text": "What energized you today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p027",
+    "text": "What energized you this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p028",
+    "text": "What energized you this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p029",
+    "text": "What energized you this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p030",
+    "text": "What energized you this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p031",
+    "text": "What drained you today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p032",
+    "text": "What drained you this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p033",
+    "text": "What drained you this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p034",
+    "text": "What drained you this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p035",
+    "text": "What drained you this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p036",
+    "text": "Who did you appreciate today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p037",
+    "text": "Who did you appreciate this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p038",
+    "text": "Who did you appreciate this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p039",
+    "text": "Who did you appreciate this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p040",
+    "text": "Who did you appreciate this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p041",
+    "text": "What did you avoid today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p042",
+    "text": "What did you avoid this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p043",
+    "text": "What did you avoid this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p044",
+    "text": "What did you avoid this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p045",
+    "text": "What did you avoid this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p046",
+    "text": "What did you finish today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p047",
+    "text": "What did you finish this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p048",
+    "text": "What did you finish this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p049",
+    "text": "What did you finish this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p050",
+    "text": "What did you finish this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p051",
+    "text": "What did you start today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p052",
+    "text": "What did you start this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p053",
+    "text": "What did you start this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p054",
+    "text": "What did you start this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p055",
+    "text": "What did you start this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p056",
+    "text": "What did you notice today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p057",
+    "text": "What did you notice this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p058",
+    "text": "What did you notice this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p059",
+    "text": "What did you notice this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p060",
+    "text": "What did you notice this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p061",
+    "text": "What made you smile today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p062",
+    "text": "What made you smile this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p063",
+    "text": "What made you smile this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p064",
+    "text": "What made you smile this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p065",
+    "text": "What made you smile this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p066",
+    "text": "What did you say no to today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p067",
+    "text": "What did you say no to this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p068",
+    "text": "What did you say no to this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p069",
+    "text": "What did you say no to this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p070",
+    "text": "What did you say no to this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p071",
+    "text": "What did you say yes to today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p072",
+    "text": "What did you say yes to this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p073",
+    "text": "What did you say yes to this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p074",
+    "text": "What did you say yes to this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p075",
+    "text": "What did you say yes to this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p076",
+    "text": "What intention did you set today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p077",
+    "text": "What intention did you set this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p078",
+    "text": "What intention did you set this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p079",
+    "text": "What intention did you set this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p080",
+    "text": "What intention did you set this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p081",
+    "text": "What would you repeat today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p082",
+    "text": "What would you repeat this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p083",
+    "text": "What would you repeat this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p084",
+    "text": "What would you repeat this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p085",
+    "text": "What would you repeat this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p086",
+    "text": "What would you change today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p087",
+    "text": "What would you change this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p088",
+    "text": "What would you change this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p089",
+    "text": "What would you change this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p090",
+    "text": "What would you change this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p091",
+    "text": "What felt meaningful today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p092",
+    "text": "What felt meaningful this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p093",
+    "text": "What felt meaningful this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p094",
+    "text": "What felt meaningful this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p095",
+    "text": "What felt meaningful this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p096",
+    "text": "What felt heavy today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p097",
+    "text": "What felt heavy this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p098",
+    "text": "What felt heavy this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p099",
+    "text": "What felt heavy this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p100",
+    "text": "What felt heavy this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p101",
+    "text": "What felt light today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p102",
+    "text": "What felt light this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p103",
+    "text": "What felt light this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p104",
+    "text": "What felt light this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p105",
+    "text": "What felt light this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p106",
+    "text": "What did you create today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p107",
+    "text": "What did you create this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p108",
+    "text": "What did you create this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p109",
+    "text": "What did you create this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p110",
+    "text": "What did you create this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p111",
+    "text": "What did you let go of today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p112",
+    "text": "What did you let go of this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p113",
+    "text": "What did you let go of this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p114",
+    "text": "What did you let go of this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p115",
+    "text": "What did you let go of this week?",
+    "category": "focus"
+  },
+  {
+    "id": "p116",
+    "text": "What did you need today?",
+    "category": "reflection"
+  },
+  {
+    "id": "p117",
+    "text": "What did you need this morning?",
+    "category": "gratitude"
+  },
+  {
+    "id": "p118",
+    "text": "What did you need this afternoon?",
+    "category": "growth"
+  },
+  {
+    "id": "p119",
+    "text": "What did you need this evening?",
+    "category": "calm"
+  },
+  {
+    "id": "p120",
+    "text": "What did you need this week?",
+    "category": "focus"
+  }
+]
